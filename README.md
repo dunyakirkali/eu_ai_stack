@@ -2,6 +2,19 @@
 
 A small project to understand where Europe sits in the AI industry stack.
 
+## Procurement explorer (research MVP)
+
+The [interactive supply-chain explorer](procurement/README.md) turns a curated
+slice of the original directory into a graph of actual AI offerings and
+documented upstream relationships. Compare GPU compute / inference options,
+trace suppliers, and export an evidence brief. No backend or API keys.
+
+```sh
+nix run path:./procurement/nix
+```
+
+Open <http://127.0.0.1:4179>. The original company directory, maps, and ETF coverage remain unchanged.
+
 ## Inspiration
 
 This started from Stubb's talk (click the thumbnail to watch, it opens at 13:14):
