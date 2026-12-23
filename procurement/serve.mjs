@@ -3,7 +3,7 @@ import {readFile} from 'node:fs/promises';
 const routes = new Map([
   ['/',['index.html','text/html']],['/index.html',['index.html','text/html']],
   ['/style.css',['style.css','text/css']],['/app.mjs',['app.mjs','text/javascript']],
-  ['/graph.mjs',['graph.mjs','text/javascript']],['/data.json',['data.json','application/json']]
+  ['/graph.mjs',['graph.mjs','text/javascript']],['/monitor.mjs',['monitor.mjs','text/javascript']],['/data.json',['data.json','application/json']]
 ]);
 const server=http.createServer(async(req,res)=>{
   res.setHeader('X-Content-Type-Options','nosniff');

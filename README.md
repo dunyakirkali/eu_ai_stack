@@ -13,7 +13,7 @@ trace suppliers, and export an evidence brief. No backend or API keys.
 nix run path:./procurement/nix
 ```
 
-Open <http://127.0.0.1:4179>. The original company directory, maps, and ETF coverage remain unchanged.
+Open <http://127.0.0.1:4179>. The original company directory, maps, and ETF coverage remain unchanged. The procurement explorer now includes an evidence monitor and browser-local watchlist; see the [monitoring instructions](procurement/README.md#supplier-evidence-monitoring).
 
 ## Inspiration
 
