@@ -8,7 +8,7 @@
         f (import nixpkgs { inherit system; }));
     in {
       devShells = forAll (pkgs: {
-        default = pkgs.mkShellNoCC { packages = [ pkgs.nodejs_24 ]; };
+        default = pkgs.mkShellNoCC { packages = [ pkgs.nodejs_24 pkgs.python3 ]; };
       });
       packages = forAll (pkgs: {
         default = pkgs.writeShellApplication {
@@ -29,6 +29,7 @@
         default = {
           type = "app";
           program = "${self.packages.${pkgs.stdenv.hostPlatform.system}.default}/bin/eu-ai-stack";
+          meta.description = "Start the EU AI Stack procurement explorer";
         };
       });
     };

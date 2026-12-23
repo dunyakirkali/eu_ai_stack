@@ -1,0 +1,51 @@
+name: Supplier evidence monitor
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supplier-evidence-monitor
+  cancel-in-progress: false
+
+jobs:
+  evidence:
+    # Only the trusted default branch writes the shared baseline cache.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Restore previous observation state
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: procurement/monitor/out/state.json
+          key: evidence-state-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: evidence-state-v1-
+      - name: Check public source documents
+        run: python3 procurement/monitor/check.py check
+      - name: Publish job summary
+        run: cat procurement/monitor/out/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Preserve observation state
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: procurement/monitor/out/state.json
+          key: evidence-state-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Publish review report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: supplier-evidence-report
+          path: |
+            procurement/monitor/out/report.json
+            procurement/monitor/out/summary.md
+          retention-days: 30
+          if-no-files-found: error
+      - name: Flag persistent failures or pending content reviews
+        run: python3 procurement/monitor/check.py flag
