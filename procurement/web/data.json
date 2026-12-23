@@ -1,0 +1,965 @@
+{
+  "snapshot": "2026-12-23",
+  "method": "Public documentary snapshot; source links are product documentation, announcements, or filings. Country denotes provider HQ/catalog country or supplier HQ—not ownership, legal control, fabrication site, or processing region. Catalog claims are not independently audited. Missing edges are unknown.",
+  "companies": {
+    "scaleway": {
+      "name": "Scaleway",
+      "country": "FR",
+      "catalogName": "Scaleway",
+      "countrySource": "root_catalog"
+    },
+    "ovh": {
+      "name": "OVHcloud",
+      "country": "FR",
+      "catalogName": "OVHcloud",
+      "countrySource": "root_catalog"
+    },
+    "ionos": {
+      "name": "IONOS",
+      "country": "DE",
+      "catalogName": "IONOS",
+      "countrySource": "root_catalog"
+    },
+    "stackit": {
+      "name": "STACKIT",
+      "country": "DE",
+      "catalogName": "STACKIT",
+      "countrySource": "root_catalog"
+    },
+    "hetzner": {
+      "name": "Hetzner",
+      "country": "DE",
+      "catalogName": "Hetzner Online",
+      "countrySource": "root_catalog"
+    },
+    "exoscale": {
+      "name": "Exoscale",
+      "country": "CH",
+      "catalogName": null,
+      "countrySource": "exo-company"
+    },
+    "nebius": {
+      "name": "Nebius",
+      "country": "NL",
+      "catalogName": "Nebius",
+      "countrySource": "nebius-hq"
+    },
+    "gcore": {
+      "name": "Gcore",
+      "country": "LU",
+      "catalogName": "Gcore",
+      "countrySource": "root_catalog"
+    },
+    "mistral": {
+      "name": "Mistral AI",
+      "country": "FR",
+      "catalogName": "Mistral AI",
+      "countrySource": "root_catalog"
+    },
+    "lighton": {
+      "name": "LightOn",
+      "country": "FR",
+      "catalogName": "LightOn",
+      "countrySource": "root_catalog"
+    },
+    "upcloud": {
+      "name": "UpCloud",
+      "country": "FI",
+      "catalogName": "UpCloud",
+      "countrySource": "root_catalog"
+    },
+    "verda": {
+      "name": "Verda",
+      "country": "FI",
+      "catalogName": "Verda (formerly DataCrunch)",
+      "countrySource": "root_catalog"
+    },
+    "aws": {
+      "name": "Amazon Web Services",
+      "country": "US",
+      "catalogName": null,
+      "countrySource": null
+    }
+  },
+  "nodes": [
+    {
+      "id": "nvidia",
+      "kind": "supplier",
+      "name": "NVIDIA",
+      "country": "US",
+      "category": "Accelerators",
+      "description": "GPU and accelerated-compute technology vendor."
+    },
+    {
+      "id": "amd",
+      "kind": "supplier",
+      "name": "AMD",
+      "country": "US",
+      "category": "Accelerators",
+      "description": "Alternative GPU architecture vendor."
+    },
+    {
+      "id": "tsmc",
+      "kind": "supplier",
+      "name": "TSMC",
+      "country": "TW",
+      "category": "Foundry",
+      "description": "Wafer manufacturing company; headquarters geography is not fab geography."
+    },
+    {
+      "id": "samsung",
+      "kind": "supplier",
+      "name": "Samsung Electronics",
+      "country": "KR",
+      "category": "Foundry / memory",
+      "description": "Semiconductor manufacturing and memory vendor."
+    },
+    {
+      "id": "skhynix",
+      "kind": "supplier",
+      "name": "SK hynix",
+      "country": "KR",
+      "category": "Memory",
+      "description": "Memory semiconductor supplier."
+    },
+    {
+      "id": "micron",
+      "kind": "supplier",
+      "name": "Micron",
+      "country": "US",
+      "category": "Memory",
+      "description": "Memory semiconductor supplier."
+    },
+    {
+      "id": "mistral-models",
+      "kind": "supplier",
+      "name": "Mistral AI models",
+      "country": "FR",
+      "category": "Model developer",
+      "description": "French model family; deployment and licensing vary by model."
+    },
+    {
+      "id": "meta",
+      "kind": "supplier",
+      "name": "Meta (Llama)",
+      "country": "US",
+      "category": "Model developer",
+      "description": "Llama model family."
+    },
+    {
+      "id": "alibaba",
+      "kind": "supplier",
+      "name": "Alibaba (Qwen)",
+      "country": "CN",
+      "category": "Model developer",
+      "description": "Qwen model family."
+    },
+    {
+      "id": "openai",
+      "kind": "supplier",
+      "name": "OpenAI (GPT-OSS)",
+      "country": "US",
+      "category": "Model developer",
+      "description": "GPT-OSS model family."
+    },
+    {
+      "id": "deepseek",
+      "kind": "supplier",
+      "name": "DeepSeek",
+      "country": "CN",
+      "category": "Model developer",
+      "description": "DeepSeek model family."
+    },
+    {
+      "id": "scw-gpu",
+      "kind": "offering",
+      "provider": "scaleway",
+      "name": "GPU Instances",
+      "category": "compute",
+      "region": "France; Poland (selected SKUs)",
+      "regionSource": "scw-gpu",
+      "portability": "VM / workload-managed",
+      "portabilitySource": "scw-gpu",
+      "description": "Rent GPU virtual machines; match hardware and region to workload.",
+      "source": "scw-gpu",
+      "status": "listed"
+    },
+    {
+      "id": "ovh-gpu",
+      "kind": "offering",
+      "provider": "ovh",
+      "name": "Public Cloud GPU",
+      "category": "compute",
+      "region": "Verify SKU and region",
+      "regionSource": null,
+      "portability": "VM / workload-managed",
+      "portabilitySource": "ovh-gpu",
+      "description": "GPU compute for training and inference.",
+      "source": "ovh-gpu",
+      "status": "listed"
+    },
+    {
+      "id": "ion-gpu",
+      "kind": "offering",
+      "provider": "ionos",
+      "name": "Cloud GPU VMs",
+      "category": "compute",
+      "region": "Verify SKU and region",
+      "regionSource": null,
+      "portability": "VM / workload-managed",
+      "portabilitySource": "ion-gpu",
+      "description": "Dedicated GPU virtual machines for accelerated workloads.",
+      "source": "ion-gpu",
+      "status": "listed"
+    },
+    {
+      "id": "stack-gpu",
+      "kind": "offering",
+      "provider": "stackit",
+      "name": "Compute Engine GPU",
+      "category": "compute",
+      "region": "Verify SKU and region",
+      "regionSource": null,
+      "portability": "VM / workload-managed",
+      "portabilitySource": "stack-gpu",
+      "description": "GPU virtual machines with selected accelerator flavors.",
+      "source": "stack-gpu",
+      "status": "listed"
+    },
+    {
+      "id": "hetz-gpu",
+      "kind": "offering",
+      "provider": "hetzner",
+      "name": "GEX dedicated GPU servers",
+      "category": "compute",
+      "region": "Finland (selected GEX models)",
+      "regionSource": "hetz-reg",
+      "portability": "Dedicated server / self-managed",
+      "portabilitySource": "hetz",
+      "description": "Dedicated hardware for running your own AI workload.",
+      "source": "hetz",
+      "status": "listed"
+    },
+    {
+      "id": "exo-gpu",
+      "kind": "offering",
+      "provider": "exoscale",
+      "name": "GPU Cloud",
+      "category": "compute",
+      "region": "Swiss / European locations; verify SKU",
+      "regionSource": "exo-gpu",
+      "portability": "VM / APIs, Terraform, Kubernetes",
+      "portabilitySource": "exo-gpu",
+      "description": "NVIDIA GPU instances across documented regions.",
+      "source": "exo-gpu",
+      "status": "listed"
+    },
+    {
+      "id": "neb-gpu",
+      "kind": "offering",
+      "provider": "nebius",
+      "name": "Self-service GPU compute",
+      "category": "compute",
+      "region": "Europe and US; select region",
+      "regionSource": "nebius-gpu",
+      "portability": "VM / workload-managed",
+      "portabilitySource": "nebius-gpu",
+      "description": "Self-service AI clusters and GPU instances.",
+      "source": "nebius-gpu",
+      "status": "listed"
+    },
+    {
+      "id": "gcore-gpu",
+      "kind": "offering",
+      "provider": "gcore",
+      "name": "GPU Virtual Machines",
+      "category": "compute",
+      "region": "Portugal (launch region)",
+      "regionSource": "gcore-gpu",
+      "portability": "VM / workload-managed",
+      "portabilitySource": "gcore-gpu",
+      "description": "GPU virtual machines launched in Sines.",
+      "source": "gcore-gpu",
+      "status": "listed"
+    },
+    {
+      "id": "up-gpu",
+      "kind": "offering",
+      "provider": "upcloud",
+      "name": "GPU Servers",
+      "category": "compute",
+      "region": "Finland and Sweden",
+      "regionSource": "upcloud",
+      "portability": "VM / SSH",
+      "portabilitySource": "upcloud-ssd",
+      "description": "Dedicated GPU cloud servers for inference, training and rendering.",
+      "source": "upcloud-ssd",
+      "status": "listed"
+    },
+    {
+      "id": "verda-gpu",
+      "kind": "offering",
+      "provider": "verda",
+      "name": "GPU Instances",
+      "category": "compute",
+      "region": "Finland and Germany (verify SKU)",
+      "regionSource": "verda-loc",
+      "portability": "VM / workload-managed",
+      "portabilitySource": "verda-gpu",
+      "description": "GPU instances for training and serving.",
+      "source": "verda-gpu",
+      "status": "listed"
+    },
+    {
+      "id": "mistral-compute",
+      "kind": "offering",
+      "provider": "mistral",
+      "name": "Mistral Compute",
+      "category": "compute",
+      "region": "Europe; confirm capacity",
+      "regionSource": null,
+      "portability": "Bare metal / managed platform",
+      "portabilitySource": "mistral-compute",
+      "description": "Integrated compute offering described in product announcement; verify availability.",
+      "source": "mistral-compute",
+      "status": "announced"
+    },
+    {
+      "id": "scw-amd",
+      "kind": "offering",
+      "provider": "scaleway",
+      "name": "AMD MI355X cluster",
+      "category": "compute",
+      "region": "Stockholm, Sweden (announced)",
+      "regionSource": "scw-amd",
+      "portability": "Confirm access and deployment options",
+      "portabilitySource": null,
+      "description": "AMD accelerator infrastructure announced October 2026.",
+      "source": "scw-amd",
+      "status": "announced"
+    },
+    {
+      "id": "scw-infer",
+      "kind": "offering",
+      "provider": "scaleway",
+      "name": "Generative APIs",
+      "category": "inference",
+      "region": "Paris, France (serverless)",
+      "regionSource": "scw-infer",
+      "portability": "OpenAI-compatible API (check per model)",
+      "portabilitySource": "scw-api",
+      "description": "Hosted models and dedicated deployments; inspect the exact deployment mode.",
+      "source": "scw-infer",
+      "status": "listed"
+    },
+    {
+      "id": "ovh-infer",
+      "kind": "offering",
+      "provider": "ovh",
+      "name": "AI Endpoints",
+      "category": "inference",
+      "region": "EU (provider statement)",
+      "regionSource": "ovh-infer",
+      "portability": "OpenAI-compatible API; open-weight catalog",
+      "portabilitySource": "ovh-models",
+      "description": "Serverless model API with a multi-vendor catalog.",
+      "source": "ovh-infer",
+      "status": "listed"
+    },
+    {
+      "id": "ion-infer",
+      "kind": "offering",
+      "provider": "ionos",
+      "name": "AI Model Hub",
+      "category": "inference",
+      "region": "Germany (documented example)",
+      "regionSource": "ion-region",
+      "portability": "OpenAI-compatible API",
+      "portabilitySource": "ion-infer",
+      "description": "Managed API offering several foundation models.",
+      "source": "ion-infer",
+      "status": "listed"
+    },
+    {
+      "id": "stack-infer",
+      "kind": "offering",
+      "provider": "stackit",
+      "name": "AI Model Serving",
+      "category": "inference",
+      "region": "Confirm processing region",
+      "regionSource": null,
+      "portability": "Managed API; contract/model review",
+      "portabilitySource": "stack-infer",
+      "description": "Managed hosting environment for language models.",
+      "source": "stack-infer",
+      "status": "listed"
+    },
+    {
+      "id": "neb-infer",
+      "kind": "offering",
+      "provider": "nebius",
+      "name": "Token Factory",
+      "category": "inference",
+      "region": "Confirm endpoint region",
+      "regionSource": null,
+      "portability": "Model API; confirm compatibility",
+      "portabilitySource": "nebius-infer",
+      "description": "Managed inference catalog with models from multiple developers.",
+      "source": "nebius-infer",
+      "status": "listed"
+    },
+    {
+      "id": "gcore-infer",
+      "kind": "offering",
+      "provider": "gcore",
+      "name": "Everywhere Inference",
+      "category": "inference",
+      "region": "Global edge; confirm EU-only configuration",
+      "regionSource": null,
+      "portability": "Deploy own or catalog model",
+      "portabilitySource": "gcore-infer",
+      "description": "Managed model inference with custom model deployment.",
+      "source": "gcore-infer",
+      "status": "listed"
+    },
+    {
+      "id": "mistral-infer",
+      "kind": "offering",
+      "provider": "mistral",
+      "name": "EU regional API",
+      "category": "inference",
+      "region": "EU / EFTA infrastructure; operational metadata may differ",
+      "regionSource": "mistral-region",
+      "portability": "OpenAI-compatible API; some models self-deployable",
+      "portabilitySource": "mistral-api",
+      "description": "Regional endpoint; verify supported features and metadata processing.",
+      "source": "mistral-region",
+      "status": "listed"
+    },
+    {
+      "id": "exo-infer",
+      "kind": "offering",
+      "provider": "exoscale",
+      "name": "Concrete AI On-demand Inference",
+      "category": "inference",
+      "region": "Swiss and European regions",
+      "regionSource": "exo-infer",
+      "portability": "OpenAI-compatible API",
+      "portabilitySource": "exo-preview",
+      "description": "Shared model API launched as public preview; validate production readiness.",
+      "source": "exo-preview",
+      "status": "preview"
+    },
+    {
+      "id": "aws-infer",
+      "kind": "offering",
+      "provider": "aws",
+      "name": "Amazon Bedrock",
+      "category": "inference",
+      "region": "EU regions supported for selected models; verify routing",
+      "regionSource": "aws-bedrock",
+      "portability": "Managed model API; validate portability",
+      "portabilitySource": "aws-mistral",
+      "description": "Non-EU comparison baseline with regional and cross-region inference modes.",
+      "source": "aws-bedrock",
+      "status": "listed"
+    },
+    {
+      "id": "lighton-platform",
+      "kind": "offering",
+      "provider": "lighton",
+      "name": "Paradigm",
+      "category": "platform",
+      "region": "Customer on-premises deployment available",
+      "regionSource": "lighton",
+      "portability": "On-premises deployment; migration requires review",
+      "portabilitySource": "lighton",
+      "description": "Enterprise search and reasoning platform, distinct from raw GPU and model APIs.",
+      "source": "lighton",
+      "status": "listed"
+    }
+  ],
+  "edges": [
+    {
+      "from": "scw-gpu",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "scw-gpu",
+      "claim": "The GPU catalog lists NVIDIA accelerator instances."
+    },
+    {
+      "from": "ovh-gpu",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "ovh-gpu",
+      "claim": "Public Cloud catalog lists NVIDIA GPUs."
+    },
+    {
+      "from": "ion-gpu",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "ion-gpu",
+      "claim": "Cloud service catalog identifies dedicated NVIDIA GPUs."
+    },
+    {
+      "from": "stack-gpu",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "stack-gpu",
+      "claim": "The service certificate identifies NVIDIA as the GPU manufacturer."
+    },
+    {
+      "from": "hetz-gpu",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "hetz",
+      "claim": "GEX catalog specifies NVIDIA RTX GPUs."
+    },
+    {
+      "from": "exo-gpu",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "exo-gpu",
+      "claim": "GPU catalog lists NVIDIA accelerator options."
+    },
+    {
+      "from": "neb-gpu",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "nebius-gpu",
+      "claim": "Self-service platform explicitly offers NVIDIA Hopper and Blackwell GPUs."
+    },
+    {
+      "from": "gcore-gpu",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "gcore-gpu",
+      "claim": "The launch announcement identifies Hopper accelerator technology."
+    },
+    {
+      "from": "up-gpu",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "upcloud",
+      "claim": "Current GPU server availability lists NVIDIA models."
+    },
+    {
+      "from": "verda-gpu",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "verda-gpu",
+      "claim": "The product documentation identifies NVIDIA drivers, CUDA and GPU hardware."
+    },
+    {
+      "from": "mistral-compute",
+      "to": "nvidia",
+      "type": "hardware",
+      "source": "mistral-compute",
+      "claim": "The announced compute offering uses NVIDIA reference architectures."
+    },
+    {
+      "from": "scw-amd",
+      "to": "amd",
+      "type": "hardware",
+      "source": "scw-amd",
+      "claim": "The announced Stockholm cluster specifies AMD Instinct MI355X accelerators."
+    },
+    {
+      "from": "scw-infer",
+      "to": "mistral-models",
+      "type": "model_option",
+      "source": "scw-api",
+      "claim": "The managed inference catalog describes a model produced by Mistral and NVIDIA."
+    },
+    {
+      "from": "ovh-infer",
+      "to": "mistral-models",
+      "type": "model_option",
+      "source": "ovh-models",
+      "claim": "Catalog offers Mistral model options."
+    },
+    {
+      "from": "ovh-infer",
+      "to": "meta",
+      "type": "model_option",
+      "source": "ovh-models",
+      "claim": "Catalog lists Llama; check model retirement dates."
+    },
+    {
+      "from": "ovh-infer",
+      "to": "alibaba",
+      "type": "model_option",
+      "source": "ovh-models",
+      "claim": "Catalog lists Qwen models."
+    },
+    {
+      "from": "ovh-infer",
+      "to": "nvidia",
+      "type": "model_option",
+      "source": "ovh-models",
+      "claim": "Catalog includes NVIDIA Nemotron models; this is a model link, not a GPU assertion."
+    },
+    {
+      "from": "ion-infer",
+      "to": "meta",
+      "type": "model_option",
+      "source": "ion-models",
+      "claim": "The LLM catalog includes Llama models."
+    },
+    {
+      "from": "ion-infer",
+      "to": "openai",
+      "type": "model_option",
+      "source": "ion-models",
+      "claim": "The LLM catalog includes GPT-OSS."
+    },
+    {
+      "from": "stack-infer",
+      "to": "meta",
+      "type": "model_option",
+      "source": "stack-infer",
+      "claim": "Documentation names Llama."
+    },
+    {
+      "from": "stack-infer",
+      "to": "mistral-models",
+      "type": "model_option",
+      "source": "stack-infer",
+      "claim": "Documentation names Mistral."
+    },
+    {
+      "from": "neb-infer",
+      "to": "meta",
+      "type": "model_option",
+      "source": "nebius-infer",
+      "claim": "Current model catalog includes Meta."
+    },
+    {
+      "from": "neb-infer",
+      "to": "openai",
+      "type": "model_option",
+      "source": "nebius-infer",
+      "claim": "Current model catalog includes OpenAI GPT-OSS."
+    },
+    {
+      "from": "neb-infer",
+      "to": "alibaba",
+      "type": "model_option",
+      "source": "nebius-infer",
+      "claim": "Current model catalog includes Qwen."
+    },
+    {
+      "from": "neb-infer",
+      "to": "deepseek",
+      "type": "model_option",
+      "source": "nebius-infer",
+      "claim": "Current model catalog includes DeepSeek."
+    },
+    {
+      "from": "neb-infer",
+      "to": "nvidia",
+      "type": "model_option",
+      "source": "nebius-infer",
+      "claim": "Current model catalog includes NVIDIA Nemotron; not a GPU assertion."
+    },
+    {
+      "from": "gcore-infer",
+      "to": "nvidia",
+      "type": "software_option",
+      "source": "gcore-dynamo",
+      "claim": "Gcore announced integration of NVIDIA Dynamo inference software. Confirm deployment use."
+    },
+    {
+      "from": "mistral-infer",
+      "to": "mistral-models",
+      "type": "model_option",
+      "source": "mistral-api",
+      "claim": "Mistral-hosted models can be accessed via a compatible API."
+    },
+    {
+      "from": "exo-infer",
+      "to": "alibaba",
+      "type": "model_option",
+      "source": "exo-preview",
+      "claim": "Public preview release identifies Qwen models."
+    },
+    {
+      "from": "aws-infer",
+      "to": "mistral-models",
+      "type": "model_option",
+      "source": "aws-mistral",
+      "claim": "Mistral Large 3 is documented as a Bedrock model option."
+    },
+    {
+      "from": "lighton-platform",
+      "to": "nvidia",
+      "type": "hardware_option",
+      "source": "lighton-nv",
+      "claim": "Paradigm was validated on NVIDIA RTX PRO Blackwell; this is an optional deployment configuration."
+    },
+    {
+      "from": "nvidia",
+      "to": "tsmc",
+      "type": "upstream",
+      "source": "nv-filing",
+      "claim": "NVIDIA discloses TSMC among wafer foundries; product-level allocation is not disclosed."
+    },
+    {
+      "from": "nvidia",
+      "to": "samsung",
+      "type": "upstream",
+      "source": "nv-filing",
+      "claim": "NVIDIA discloses Samsung among wafer foundries and memory vendors."
+    },
+    {
+      "from": "nvidia",
+      "to": "skhynix",
+      "type": "upstream",
+      "source": "nv-filing",
+      "claim": "NVIDIA names SK hynix as a memory vendor."
+    },
+    {
+      "from": "nvidia",
+      "to": "micron",
+      "type": "upstream",
+      "source": "nv-filing",
+      "claim": "NVIDIA names Micron as a memory vendor."
+    }
+  ],
+  "sources": {
+    "scw-gpu": {
+      "title": "Scaleway GPU instances: choosing a GPU",
+      "url": "https://www.scaleway.com/en/choose-the-right-gpu/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "scw-amd": {
+      "title": "Scaleway October 2026 infrastructure announcement",
+      "url": "https://www.scaleway.com/en/news/scaleway-scales-up-to-power-europes-ai-ambitions/",
+      "kind": "Provider announcement",
+      "checked": "2026-12-23"
+    },
+    "scw-infer": {
+      "title": "Scaleway Generative APIs FAQ",
+      "url": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "scw-api": {
+      "title": "Scaleway managed inference",
+      "url": "https://www.scaleway.com/en/inference/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "ovh-gpu": {
+      "title": "OVHcloud Public Cloud pricing and GPU catalog",
+      "url": "https://www.ovhcloud.com/en/public-cloud/prices/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "ovh-infer": {
+      "title": "OVHcloud AI Endpoints",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "ovh-models": {
+      "title": "OVHcloud AI Endpoints model catalog",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "ion-gpu": {
+      "title": "IONOS cloud service catalog",
+      "url": "https://docs.ionos.com/cloud/support/general-information/service-catalog",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "ion-infer": {
+      "title": "IONOS AI Model Hub overview",
+      "url": "https://docs.ionos.com/cloud/ai/ai-model-hub/ai-model-hub",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "ion-models": {
+      "title": "IONOS AI Model Hub LLM list",
+      "url": "https://docs.ionos.com/cloud/ai/ai-model-hub/models/llms",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "ion-region": {
+      "title": "IONOS developer training: Model Hub integration",
+      "url": "https://learn.cloud.ionos.com/developer/en/courses/module-4/unit-4.4-ai-model-hub.html",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "stack-gpu": {
+      "title": "STACKIT Compute Engine GPU service certificate",
+      "url": "https://www.stackit.de/wp-content/uploads/2025/09/V3.1_Compute-Engine-GPU_DE-valid-from-12.09.2025.pdf",
+      "kind": "Service certificate",
+      "checked": "2026-12-23"
+    },
+    "stack-infer": {
+      "title": "STACKIT AI Model Serving documentation",
+      "url": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "hetz": {
+      "title": "Hetzner GEX GPU server catalog",
+      "url": "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "hetz-reg": {
+      "title": "Hetzner GPU GEX430 announcement",
+      "url": "https://www.hetzner.com/blog/news-vier-gp-us-ein-server-der-gex-430/",
+      "kind": "Provider announcement",
+      "checked": "2026-12-23"
+    },
+    "exo-gpu": {
+      "title": "Exoscale GPU cloud",
+      "url": "https://www.exoscale.com/gpu/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "exo-company": {
+      "title": "Exoscale company FAQ",
+      "url": "https://www.exoscale.com/faq/general/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "exo-infer": {
+      "title": "Exoscale On-demand Inference documentation",
+      "url": "https://community.exoscale.com/product/concrete-ai/on-demand-inference/overview/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "exo-preview": {
+      "title": "Exoscale public preview changelog",
+      "url": "https://changelog.exoscale.com/ai-on-demand-inference-public-preview/",
+      "kind": "Provider announcement",
+      "checked": "2026-12-23"
+    },
+    "nebius-gpu": {
+      "title": "Nebius self-service GPU clusters",
+      "url": "https://nebius.com/self-service",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "nebius-infer": {
+      "title": "Nebius Token Factory model catalog",
+      "url": "https://nebius.com/token-factory/models",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "nebius-hq": {
+      "title": "Nebius headquarters and AI cloud description",
+      "url": "https://careers.nebius.com/job?gh_jid=5026517101",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "gcore-gpu": {
+      "title": "Gcore GPU VMs launch in Portugal",
+      "url": "https://gcore.com/press-releases/gpu-vm-on-nvidia-ai-infrastructure",
+      "kind": "Provider announcement",
+      "checked": "2026-12-23"
+    },
+    "gcore-infer": {
+      "title": "Gcore Everywhere Inference",
+      "url": "https://gcore.com/everywhere-inference",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "gcore-dynamo": {
+      "title": "Gcore NVIDIA Dynamo integration",
+      "url": "https://gcore.com/press-releases/nvidia-dynamo-on-gcore",
+      "kind": "Provider announcement",
+      "checked": "2026-12-23"
+    },
+    "mistral-region": {
+      "title": "Mistral regional inference documentation",
+      "url": "https://docs.mistral.ai/inference/regional-inference",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "mistral-api": {
+      "title": "Mistral chat completions API",
+      "url": "https://docs.mistral.ai/inference/conversations/chat-completion",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "mistral-local": {
+      "title": "Mistral model self-deployment",
+      "url": "https://docs.mistral.ai/inference/deployment/local-deployment",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "mistral-compute": {
+      "title": "Mistral Compute infrastructure announcement",
+      "url": "https://mistral.ai/news/mistral-compute/",
+      "kind": "Provider announcement",
+      "checked": "2026-12-23"
+    },
+    "lighton": {
+      "title": "LightOn Paradigm deployment in France",
+      "url": "https://lighton.ai/fr-blog-posts/ia-souveraine-en-production-30-de-tickets-it-en-moins-pour-la-region-ile-de-france",
+      "kind": "Provider case study",
+      "checked": "2026-12-23"
+    },
+    "lighton-nv": {
+      "title": "LightOn Paradigm NVIDIA hardware validation",
+      "url": "https://lighton.ai/lighton-blogs/lighton-democratizes-private-ai",
+      "kind": "Provider announcement",
+      "checked": "2026-12-23"
+    },
+    "upcloud": {
+      "title": "UpCloud GPU availability",
+      "url": "https://upcloud.com/docs/products/gpu-servers/availability/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "upcloud-ssd": {
+      "title": "UpCloud GPU instance deployment guide",
+      "url": "https://upcloud.com/docs/guides/get-started-gpu-servers/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "verda-gpu": {
+      "title": "Verda GPU instances",
+      "url": "https://verda.com/gpu-instances",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "verda-loc": {
+      "title": "Verda data center locations",
+      "url": "https://docs.verda.com/start-here/locations-and-sustainability/",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "aws-bedrock": {
+      "title": "Amazon Bedrock regional model availability",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "aws-mistral": {
+      "title": "Amazon Bedrock Mistral Large 3 model card",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-large-3.html",
+      "kind": "Provider documentation",
+      "checked": "2026-12-23"
+    },
+    "nv-filing": {
+      "title": "NVIDIA FY2026 Form 10-K, manufacturing and supply",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "kind": "Regulatory filing",
+      "checked": "2026-12-23"
+    },
+    "commission": {
+      "title": "European Commission cloud sovereignty procurement award",
+      "url": "https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en",
+      "kind": "Public authority",
+      "checked": "2026-12-23"
+    }
+  }
+}
