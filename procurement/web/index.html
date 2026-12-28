@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EU AI Stack · Supply chain explorer</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="topbar"><div class="brand"><div class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 8h22L16 25Z M5 8l11 9 11-9 M16 17v8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="5" cy="8" r="2.5"/><circle cx="27" cy="8" r="2.5"/><circle cx="16" cy="17" r="2.5"/><circle cx="16" cy="25" r="2.5"/></svg></div><div><strong>EU AI Stack</strong><small>SUPPLY CHAIN INTELLIGENCE</small></div></div><span class="badge">Research preview · <span id="snapshot"></span></span></header>
+  <main>
+    <div class="hero"><div><p class="eyebrow">PROCUREMENT EXPLORER</p><h1>Know what your AI stack depends on.</h1><p>Choose services, trace documented upstream relationships and compare alternatives. A European provider can still use global technology.</p></div><button id="export" class="button secondary">Download evidence brief</button></div>
+    <div class="layout">
+      <aside class="card selector">
+        <h2>Compose your stack</h2><p class="muted">Pick up to 5 offerings. No account or company details needed.</p>
+        <div class="preset-row"><button id="gpu-preset" class="button subtle">GPU concentration</button><button id="inference-preset" class="button subtle">Inference options</button><button id="reset" class="button text-button">Clear</button></div>
+        <label for="search">Find an offering</label><input id="search" type="search" placeholder="Provider, service or country">
+        <label for="category">Category</label><select id="category"><option value="">All categories</option><option value="compute">GPU compute</option><option value="inference">Managed inference</option><option value="platform">Enterprise platform</option></select>
+        <label class="checkbox"><input type="checkbox" id="eu-only"> Filter catalog to EU HQ</label>
+        <div class="selection-count"><strong id="selected-count">0 selected</strong><span id="catalog-count"></span></div>
+        <div id="selected-chips" class="chips"></div><p id="selection-status" role="status" class="muted"></p><div id="offerings" class="offerings"></div>
+      </aside>
+      <section class="workspace" aria-label="Analysis">
+        <div class="stats" id="stats"></div>
+        <section class="card graph-card"><div class="section-head"><div><h2>Dependency graph</h2><p class="muted">Connections represent documented relationships, not proven exclusive dependencies.</p></div><label class="checkbox options"><input id="include-options" type="checkbox" checked> Include optional relationships</label></div>
+          <div class="legend"><span><i class="legend-line hardware"></i> Listed hardware</span><span><i class="legend-line option"></i> Optional model/software or hardware</span><span><i class="legend-line upstream"></i> Corporate upstream supplier</span></div>
+          <div class="graph-scroll"><svg id="graph" role="group" aria-label="Interactive dependency graph"></svg></div>
+          <p class="muted graph-note">Select a service or supplier node for evidence below. Corporate supply disclosures do not identify the exact chip, factory, contract or substitution capacity.</p>
+        </section>
+        <div class="two-col">
+          <section class="card"><div class="section-head"><div><h2>Supplier exposure</h2><p class="muted">Trace selected offerings to a supplier.</p></div></div>
+            <label for="supplier" class="sr-only">Supplier to trace</label><select id="supplier"></select>
+            <div class="exposure-summary" id="exposure-summary" aria-live="polite"></div><div id="paths"></div>
+          </section>
+          <section class="card"><h2>Explore alternatives</h2><p class="muted">Same service category, not guaranteed drop-in replacements.</p><label for="alternative" class="sr-only">Offering to replace</label><select id="alternative"></select><div id="alternatives"></div><p class="muted">A missing path is a research gap, not evidence of independence. Preview and announced products need availability checks.</p></section>
+        </div>
+        <section class="card detail"><h2>Evidence and verification gaps</h2><div id="detail"></div></section>
+        <div class="method"><strong>Research snapshot, not a sovereignty rating.</strong> Country labels refer to headquarters or the original company catalog, never beneficial ownership, controlling jurisdiction or manufacturing location. Hosting locations are separate provider statements. No claim is made about compliance, actual customer configuration, guaranteed availability or commercial suitability. Source-backed edges are not exhaustive.</div>
+      </section>
+    </div>
+  </main><footer><span>EU AI STACK</span><span id="footer-data"></span><a href="https://github.com/dunyakirkali/eu_ai_stack" target="_blank" rel="noopener noreferrer">Original project</a></footer>
+</body></html>
