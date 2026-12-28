@@ -1,4 +1,5 @@
 import {createGraph, validateData, geography, categoryLabels, relation} from './graph.mjs';
+import {mountMonitor} from './monitor.mjs';
 const $=id=>document.getElementById(id);
 const res=await fetch('./data.json');
 if(!res.ok) throw new Error('Unable to load public snapshot');
@@ -152,7 +153,7 @@ function renderDetail(){
   detail.append(el('p','muted','Ask for current contractual entity, subprocessors, processing regions, hardware/driver bills of materials, model license, exit plan, and verified replacement capacity.'));
   $('detail').replaceChildren(detail);
 }
-function renderResults(){renderStats();renderGraph();renderExposure();renderAlternatives();renderDetail()}
+function renderResults(){renderStats();renderGraph();renderExposure();renderAlternatives();renderDetail();renderMonitor()}
 function render(){$('selection-status').textContent='';renderOfferings();renderResults()}
 $('search').addEventListener('input',renderOfferings);
 $('category').addEventListener('change',renderOfferings);
@@ -179,4 +180,5 @@ $('export').addEventListener('click',()=>{
 });
 $('snapshot').textContent=data.snapshot;
 $('footer-data').textContent=g.offerings.length+' offerings · '+data.edges.length+' sourced relationships · '+Object.keys(data.sources).length+' evidence sources';
+const renderMonitor=mountMonitor(data,g,()=>state.selected,options);
 render();

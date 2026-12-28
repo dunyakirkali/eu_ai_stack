@@ -17,7 +17,7 @@ test('local launcher serves only browser assets',async()=>{
     assert.match(await home.text(),/Know what your AI stack depends on/);
     const data=await (await fetch(base+'/data.json')).json();
     assert.equal(data.nodes.filter(n=>n.kind==='offering').length,22);
-    for(const asset of ['style.css','app.mjs','graph.mjs'])assert.equal((await fetch(base+'/'+asset)).status,200);
+    for(const asset of ['style.css','app.mjs','graph.mjs','monitor.mjs'])assert.equal((await fetch(base+'/'+asset)).status,200);
     assert.equal((await fetch(base+'/../companies.json')).status,404);
     assert.equal((await fetch(base+'/serve.mjs')).status,404);
   }finally{if(child.exitCode===null){child.kill();await once(child,'exit')}}

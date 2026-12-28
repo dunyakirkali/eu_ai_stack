@@ -1,0 +1,499 @@
+{
+  "schema": 1,
+  "sources": {
+    "exo-company": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "4c453b5eaf254ccf55e291d94bc89402368321db9a8accce3d314f06e70a1244",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "4c453b5eaf254ccf55e291d94bc89402368321db9a8accce3d314f06e70a1244",
+        "effective_url": "https://www.exoscale.com/faq/general/",
+        "length": 4665,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://www.exoscale.com/faq/general/"
+    },
+    "exo-gpu": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "34cfdf69a446b2eb1ca810bbf1f292c88c65c7cca0a70f65ff22364a4ebeaefb",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "34cfdf69a446b2eb1ca810bbf1f292c88c65c7cca0a70f65ff22364a4ebeaefb",
+        "effective_url": "https://www.exoscale.com/gpu/",
+        "length": 11704,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://www.exoscale.com/gpu/"
+    },
+    "exo-infer": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "c28adc7723a3d6730bad63da8426c05ced9cdfdaf1c5fea97e9ab36d21d20ddf",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "c28adc7723a3d6730bad63da8426c05ced9cdfdaf1c5fea97e9ab36d21d20ddf",
+        "effective_url": "https://community.exoscale.com/product/concrete-ai/on-demand-inference/overview/",
+        "length": 7635,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://community.exoscale.com/product/concrete-ai/on-demand-inference/overview/"
+    },
+    "exo-preview": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "bc54eff08fedf63018bbf8f735b9968e235236b06fbeaad10fa1a2176abcb0cc",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "bc54eff08fedf63018bbf8f735b9968e235236b06fbeaad10fa1a2176abcb0cc",
+        "effective_url": "https://changelog.exoscale.com/ai-on-demand-inference-public-preview/",
+        "length": 1500,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://changelog.exoscale.com/ai-on-demand-inference-public-preview/"
+    },
+    "gcore-dynamo": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "d13ac64d39a733bb9440e47951af4811e8843f376cc0fdb44b943e2505a1a536",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "d13ac64d39a733bb9440e47951af4811e8843f376cc0fdb44b943e2505a1a536",
+        "effective_url": "https://gcore.com/press-releases/nvidia-dynamo-on-gcore",
+        "length": 13212,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://gcore.com/press-releases/nvidia-dynamo-on-gcore"
+    },
+    "gcore-gpu": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "3adf963a72ddfd55bf165cb39645130dbade1ddff0d779edc8367b85219fd657",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "3adf963a72ddfd55bf165cb39645130dbade1ddff0d779edc8367b85219fd657",
+        "effective_url": "https://gcore.com/press-releases/gpu-vm-on-nvidia-ai-infrastructure",
+        "length": 14334,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://gcore.com/press-releases/gpu-vm-on-nvidia-ai-infrastructure"
+    },
+    "gcore-infer": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "96b9c6fa2284301fd97a12d8440afd8a990625b5316283703969064ccb39a109",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "96b9c6fa2284301fd97a12d8440afd8a990625b5316283703969064ccb39a109",
+        "effective_url": "https://gcore.com/everywhere-inference",
+        "length": 18306,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://gcore.com/everywhere-inference"
+    },
+    "hetz": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "e54bb44ee539c81d73a1e05fabedea8b9ff1c9a770383adefd998797586eb826",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "e54bb44ee539c81d73a1e05fabedea8b9ff1c9a770383adefd998797586eb826",
+        "effective_url": "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/",
+        "length": 12362,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/"
+    },
+    "hetz-reg": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "4d83030705a2c9eb3f6288438eb5d8ff963eb51e156a7d14943ece617f5ce882",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "4d83030705a2c9eb3f6288438eb5d8ff963eb51e156a7d14943ece617f5ce882",
+        "effective_url": "https://www.hetzner.com/blog/news-vier-gp-us-ein-server-der-gex-430/",
+        "length": 7259,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://www.hetzner.com/blog/news-vier-gp-us-ein-server-der-gex-430/"
+    },
+    "ion-gpu": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "b2896caad734f5fd7a2cabe68da88e2916395b3a86f6b73412e9aefa93c2cdb0",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "b2896caad734f5fd7a2cabe68da88e2916395b3a86f6b73412e9aefa93c2cdb0",
+        "effective_url": "https://docs.ionos.com/cloud/support/general-information/service-catalog",
+        "length": 85814,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://docs.ionos.com/cloud/support/general-information/service-catalog"
+    },
+    "ion-infer": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "443dea0e8395580c8d108a0249b5d12ab1462651a2a14eb64f8e31ca89e0278f",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "443dea0e8395580c8d108a0249b5d12ab1462651a2a14eb64f8e31ca89e0278f",
+        "effective_url": "https://docs.ionos.com/cloud/ai/ai-model-hub/ai-model-hub",
+        "length": 6672,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://docs.ionos.com/cloud/ai/ai-model-hub/ai-model-hub"
+    },
+    "ion-models": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "a9cc6dadf10fa8049bc1341b5f0209c176aac086a46b1a3476e0d9aa01a1f685",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "a9cc6dadf10fa8049bc1341b5f0209c176aac086a46b1a3476e0d9aa01a1f685",
+        "effective_url": "https://docs.ionos.com/cloud/ai/ai-model-hub/models/llms",
+        "length": 3135,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://docs.ionos.com/cloud/ai/ai-model-hub/models/llms"
+    },
+    "mistral-api": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "9145e4e8d72ab7dfb6a9df424ceac172a33e4cd7376bc6765ea19fcfb1c80c7b",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "9145e4e8d72ab7dfb6a9df424ceac172a33e4cd7376bc6765ea19fcfb1c80c7b",
+        "effective_url": "https://docs.mistral.ai/inference/conversations/chat-completion",
+        "length": 27384,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://docs.mistral.ai/inference/conversations/chat-completion"
+    },
+    "mistral-compute": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "784df308adc6813b08f10f69438c3695d382f9486d87cf4446f4b19a1f6a38cc",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "784df308adc6813b08f10f69438c3695d382f9486d87cf4446f4b19a1f6a38cc",
+        "effective_url": "https://mistral.ai/news/mistral-compute/",
+        "length": 4226,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://mistral.ai/news/mistral-compute/"
+    },
+    "mistral-region": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "c772f67cfafdd293be92bdde0cc8f5e36a056e5671b90e1167ef7260c98ac4c9",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "c772f67cfafdd293be92bdde0cc8f5e36a056e5671b90e1167ef7260c98ac4c9",
+        "effective_url": "https://docs.mistral.ai/inference/regional-inference",
+        "length": 8201,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://docs.mistral.ai/inference/regional-inference"
+    },
+    "nebius-gpu": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "38fbd2d018403c24f5534c0aaf4f1723e85954af08ddca2173bd2a6a2363cb10",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "38fbd2d018403c24f5534c0aaf4f1723e85954af08ddca2173bd2a6a2363cb10",
+        "effective_url": "https://nebius.com/self-service",
+        "length": 2421,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://nebius.com/self-service"
+    },
+    "nebius-infer": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "29071a5cb922247839bf6e56900051f8c55711b67ead194be2621dd9652eff74",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "29071a5cb922247839bf6e56900051f8c55711b67ead194be2621dd9652eff74",
+        "effective_url": "https://nebius.com/token-factory/models",
+        "length": 4249,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://nebius.com/token-factory/models"
+    },
+    "nv-filing": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "6b1a6589e407cb2691af9f224705237e445774395438f820ed9dcc3ee940f1ac",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "6b1a6589e407cb2691af9f224705237e445774395438f820ed9dcc3ee940f1ac",
+        "effective_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+        "length": 361481,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+    },
+    "ovh-gpu": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "2eaf92e965bf25f2d1070b18a82f5cf9de0bfb4a0a005948798dd241930bcb9d",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "2eaf92e965bf25f2d1070b18a82f5cf9de0bfb4a0a005948798dd241930bcb9d",
+        "effective_url": "https://www.ovhcloud.com/en/public-cloud/prices/",
+        "length": 84937,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://www.ovhcloud.com/en/public-cloud/prices/"
+    },
+    "ovh-infer": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "3033c24c847366d368b79d36ed3640544083d760d55f0565a94d63badd5a83ab",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "3033c24c847366d368b79d36ed3640544083d760d55f0565a94d63badd5a83ab",
+        "effective_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+        "length": 6635,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+    },
+    "ovh-models": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "83f1afb010dbdae6e3c29c59b22415f7f3616a5a7d2428ab7e39ade08b0b3fd3",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "83f1afb010dbdae6e3c29c59b22415f7f3616a5a7d2428ab7e39ade08b0b3fd3",
+        "effective_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+        "length": 10316,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/"
+    },
+    "stack-infer": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "c6da0e3c97e97339c7409b64a6bc1069796ef1dc9aca08904a67f76d51c8668d",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "c6da0e3c97e97339c7409b64a6bc1069796ef1dc9aca08904a67f76d51c8668d",
+        "effective_url": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/",
+        "length": 1002,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/"
+    },
+    "upcloud": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "ee008a00397d6db4fd808239bb14f9799f238a90d082a03d85ef3f112284a3b5",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "ee008a00397d6db4fd808239bb14f9799f238a90d082a03d85ef3f112284a3b5",
+        "effective_url": "https://upcloud.com/docs/products/gpu-servers/availability/",
+        "length": 4047,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://upcloud.com/docs/products/gpu-servers/availability/"
+    },
+    "upcloud-ssd": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "95609e133efecc029358cb6e7d48313ab8574ee93eeb2ed500da2e309ed0007e",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "95609e133efecc029358cb6e7d48313ab8574ee93eeb2ed500da2e309ed0007e",
+        "effective_url": "https://upcloud.com/docs/guides/get-started-gpu-servers/",
+        "length": 16302,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://upcloud.com/docs/guides/get-started-gpu-servers/"
+    },
+    "verda-gpu": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "a1cea28be8281b0f92ecfda73fe7442c9799b31eb13656e288edaeb0299f5e88",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "a1cea28be8281b0f92ecfda73fe7442c9799b31eb13656e288edaeb0299f5e88",
+        "effective_url": "https://verda.com/gpu-instances",
+        "length": 1386,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://verda.com/gpu-instances"
+    },
+    "verda-loc": {
+      "baseline": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "503ebc6f45aef2de136a09b18f5d1b21f297410162735fd6fd23e8499717a518",
+        "normalizer": "visible-text-v1"
+      },
+      "checked_at": "2026-12-23T13:54:31+00:00",
+      "failures": 0,
+      "last": {
+        "at": "2026-12-23T13:54:31+00:00",
+        "digest": "503ebc6f45aef2de136a09b18f5d1b21f297410162735fd6fd23e8499717a518",
+        "effective_url": "https://docs.verda.com/start-here/locations-and-sustainability/",
+        "length": 883,
+        "normalizer": "visible-text-v1"
+      },
+      "pending": false,
+      "transition": null,
+      "url": "https://docs.verda.com/start-here/locations-and-sustainability/"
+    }
+  }
+}

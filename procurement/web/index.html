@@ -28,6 +28,13 @@
           <div class="graph-scroll"><svg id="graph" role="group" aria-label="Interactive dependency graph"></svg></div>
           <p class="muted graph-note">Select a service or supplier node for evidence below. Corporate supply disclosures do not identify the exact chip, factory, contract or substitution capacity.</p>
         </section>
+        <section class="card monitor" aria-labelledby="monitor-heading">
+          <div class="section-head"><div><p class="eyebrow">ONGOING MONITORING</p><h2 id="monitor-heading">Supplier evidence watch</h2><p class="muted">Check source-document changes against your stack. A changed document is a review candidate, not confirmation that the supplier relationship changed.</p></div><div class="monitor-buttons"><button id="monitor-demo" class="button subtle">Try simulated changes</button></div></div>
+          <div class="watchlist"><div><strong>Watchlist</strong><p id="watch-summary" class="muted"></p><p class="muted">Saved locally in your browser; never sent to the monitor.</p></div><div class="monitor-buttons"><button id="watch-save" class="button subtle">Save current stack</button><button id="watch-clear" class="button text-button">Use current stack</button></div></div>
+          <div class="monitor-input"><label for="monitor-file">Import monitoring report (JSON)</label><input id="monitor-file" type="file" accept=".json,application/json"><label class="checkbox"><input type="checkbox" id="watch-only" checked> Only my watchlist</label></div>
+          <p role="status" id="monitor-status" class="muted"></p><div id="watch-stats" class="watch-stats"></div><div id="monitor-results"></div>
+          <p class="muted monitor-help">A recurring repository workflow checks public evidence pages after this feature is merged. Import its report to map changes or unavailable sources to your watched offerings. No catalog facts are updated automatically.</p>
+        </section>
         <div class="two-col">
           <section class="card"><div class="section-head"><div><h2>Supplier exposure</h2><p class="muted">Trace selected offerings to a supplier.</p></div></div>
             <label for="supplier" class="sr-only">Supplier to trace</label><select id="supplier"></select>
